@@ -1,0 +1,6 @@
+name: BlockRestorer
+version: 1.0
+main: ru.myplugin.blockrestorer.BlockRestorer
+api-version: '1.21'
+depend: [WorldGuard]
+author: CustomAI
